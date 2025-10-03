@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <link rel="stylesheet" href="./css/style.css">
+  <title>Contact Form - Modern</title>
+</head>
+<body>
+  <h1>Contact <span>Us</span></h1>
+  <p class="subtitle">We’d love to hear from you! Fill out the form and we’ll get back to you soon.</p>
+
+  <div class="contact-wrapper">
+    <!-- Left Side (Form) -->
+    <div class="form-side">
+      <h2>Get in Touch</h2>
+      <p>Have a question, suggestion, or just want to say hello? Send us a message and we’ll respond as quickly as possible.</p>
+      <form id="contactForm" novalidate>
+        <div class="input-row">
+          <div style="flex:1;">
+            <input type="text" id="firstName" placeholder="First Name" />
+            <div class="error" id="firstNameError"></div>
+          </div>
+          <div style="flex:1;">
+            <input type="text" id="lastName" placeholder="Last Name" />
+            <div class="error" id="lastNameError"></div>
+          </div>
+        </div>
+        <div>
+          <input type="email" id="email" placeholder="Email Address" />
+          <div class="error" id="emailError"></div>
+        </div>
+        <div>
+          <input type="tel" id="phone" placeholder="Phone Number (optional)" />
+        </div>
+        <div>
+          <textarea id="message" placeholder="Write your message here..."></textarea>
+          <div class="error" id="messageError"></div>
+        </div>
+        <button type="submit">Send Message</button>
+      </form>
+    </div>
+
+    <!-- Right Side (Image + Quote) -->
+    <div class="image-side">
+      <img src="https://media.istockphoto.com/id/2183452542/vector/customer-services-and-support-consultant-or-suggestions-hotline-customers-ask-for-advice.jpg?s=612x612&w=0&k=20&c=Q177CD98lL2ariSLwXLWBKfuP_eGlTc67EgR-fxoxdI=" alt="Customer Support"/>
+
+      <p class="quote">
+        “We’re here to help! Your feedback and questions are always welcome.”  
+      </p>
+    </div>
+  </div>
+
+  <script src="./script.js"></script>
+</body>
+</html>
